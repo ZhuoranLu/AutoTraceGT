@@ -45,11 +45,12 @@ const taxonomyResults = [
 ] as const;
 
 const citation = [
-  '@misc{lu2026groundedtheory,',
+  '@inproceedings{lu2026groundedtheory,',
   '  title={Using Grounded Theory for Agent Behavior Analysis at Scale},',
   '  author={Lu, Zhuoran and Gao, Jie and Yu, Yangyang and Li, Zhuoyan and Jiang, Nan and Meng, Yibo and Zang, Chengxi and Xiao, Ziang},',
+  '  booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},',
   '  year={2026},',
-  '  note={Manuscript}',
+  '  publisher={Association for Computational Linguistics}',
   '}',
 ].join('\n');
 
@@ -88,7 +89,7 @@ export default function App() {
           <div className="hero-orb hero-orb-one" aria-hidden="true" />
           <div className="hero-orb hero-orb-two" aria-hidden="true" />
           <div className="page-shell hero-content">
-            <p className="eyebrow">AutoTraceGT</p>
+            <p className="eyebrow">Findings of EMNLP 2026</p>
             <h1>Using Grounded Theory for Agent Behavior Analysis at Scale</h1>
             <p className="hero-deck">
               Turning agent trajectories into task-specific, auditable
@@ -484,10 +485,10 @@ export default function App() {
           <div className="page-shell citation-grid">
             <div>
               <p className="section-kicker">Citation</p>
-              <h2 id="citation-title">Cite the manuscript</h2>
+              <h2 id="citation-title">Cite the paper</h2>
               <p className="citation-note">
-                Publication metadata can replace this manuscript entry when a
-                final venue or archival identifier is available.
+                Findings of the Association for Computational Linguistics:
+                EMNLP 2026.
               </p>
             </div>
             <div className="citation-card">
